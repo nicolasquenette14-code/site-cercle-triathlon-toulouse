@@ -211,6 +211,11 @@ section { padding: clamp(4rem, 9vw, 7rem) 0; }
 .flux a:hover .legende, .flux a:focus-visible .legende { opacity: 1; }
 .flux-vide { grid-column: 1 / -1; background: var(--blanc); border: 1px dashed var(--filet); border-radius: 6px; padding: 3rem 2rem; text-align: center; color: var(--gris); }
 .flux-vide a { aspect-ratio: auto; background: none; display: inline; color: var(--violet); font-weight: 700; }
+.actu { display: grid; grid-template-columns: 260px 1fr; gap: 2rem; align-items: center; background: var(--blanc); border: 1px solid var(--filet); border-radius: 6px; overflow: hidden; margin-bottom: 1.5rem; }
+.actu img { width: 100%; height: 100%; min-height: 260px; object-fit: cover; }
+.actu-texte { padding: 2rem 2.25rem 2rem 0; }
+.actu h3 { margin-bottom: .6rem; }
+.actu p { color: var(--gris); margin-bottom: 1.25rem; max-width: 65ch; }
 
 /* Partenaires */
 .partenaires { background: var(--blanc); }
@@ -265,6 +270,9 @@ dialog p { color: var(--gris); font-size: .95rem; }
 dialog .fermer { float: right; }
 
 @media (max-width: 960px) {
+  .actu { grid-template-columns: 1fr; gap: 0; }
+  .actu img { height: 220px; min-height: 0; }
+  .actu-texte { padding: 1.5rem; }
   .menu { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--blanc); flex-direction: column; align-items: flex-start; padding: 1.5rem; gap: 1.1rem; border-bottom: 1px solid var(--filet); }
   .menu.ouvert { display: flex; }
   .menu-bouton { display: block; }
@@ -445,6 +453,14 @@ dialog .fermer { float: right; }
         </div>
         <a class="bouton" href="https://instagram.com/cercletriathlontoulouse" target="_blank" rel="noopener">Suivre sur Instagram</a>
       </div>
+      <article class="actu">
+        <img src="images/tunnel-800.webp" alt="Groupe de triathlètes à vélo pendant un stage" width="800" height="1200" loading="lazy">
+        <div class="actu-texte">
+          <h3>Stage triathlon à Girona, du 10 au 17 avril 2027</h3>
+          <p>Cercle Endurance, partenaire du club, organise une semaine de stage en Espagne, à environ 3 h de route de Toulouse. Deux coachs encadrent deux groupes de niveau en natation, à vélo et en course à pied. L'hôtel est en pension complète, à 10 minutes à pied d'une piscine olympique. Le tarif est de 800 € pour les membres du club et de 900 € pour les extérieurs, transport non inclus.</p>
+          <a class="bouton" href="https://www.cercleendurance.com/stagegerone" target="_blank" rel="noopener">Voir le stage triathlon à Girona</a>
+        </div>
+      </article>
       <div class="flux" id="flux" data-flux="">
         <p class="flux-vide">Retrouvez toutes nos actualités sur <a href="https://instagram.com/cercletriathlontoulouse" target="_blank" rel="noopener">Instagram</a>.</p>
       </div>
